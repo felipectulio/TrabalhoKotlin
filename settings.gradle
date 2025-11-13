@@ -1,0 +1,2 @@
+rootProject.name='GymLog_FinalComplete'
+include ':app'
